@@ -5,7 +5,7 @@ import CounterTimer from './Component/CounterTimer';
 function App() {
   return (
     <div className="App">
-      <CounterTimer/>
+      <CounterTimer />
     </div>
   );
 }
